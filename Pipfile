@@ -1,0 +1,24 @@
+[[source]]
+name = "pypi"
+url = "https://pypi.org/simple"
+verify_ssl = true
+
+[packages]
+Flask = "*"
+Flask_Cors = "*"
+Flask_JWT_Extended = "*"
+loguru = "*"
+pandas = "*"
+peewee = "*"
+psycopg2-binary = "*"
+python-dotenv = "*"
+Requests = "*"
+SQLAlchemy = "*"
+gunicorn = "*"
+numpy = "*"
+peewee-db-evolve= "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.11"
